@@ -1,0 +1,31 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  padding: 50px 70px;
+  background-color: rgb(228, 102, 17);
+  margin: 20px;
+  width: fit-content;
+  border-radius: 50%;
+}
+
+button {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 10px;
+}
